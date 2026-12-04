@@ -2,6 +2,14 @@
 
 *A collection of generated html files with summarized versions of the unit files from MegaMek.*
 
+When I started this project, it was because I wasn't satisfied with the existing options for browsing BattleTech units online. At the time, the Master Unit List didn't have any information about unit equipment, MekBay did not exist yet, and other options were at best 'Mechs only. 
+
+The situation today is drastically different. The Master Unit List now contains full record sheets. MekBay, from the same group that develops MegaMek, offers both summaries of units and their full record sheets. Flechs Sheets has also expanded its offering too. 
+
+With those options now available, I've decided to wind down this project and focus my efforts elsewhere. 
+
+----------
+
 The generated html files are hosted with GitHub Pages here: [MegaMek Unit Digest](https://scottboehmer.github.io/megamek-unit-digest/)
 
 ## About
